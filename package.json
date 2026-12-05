@@ -1,0 +1,12 @@
+{
+    "name": "blog",
+    "version": "0.0.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/gabrondev/blog"
+    },
+    "author": "GabronDEV",
+    "license": "MIT",
+    "homepage": "https://github.com/gabrondev/blog",
+    "description": "Blog pessoal para compartilhar conhecimentos, com CMS próprio."
+}
